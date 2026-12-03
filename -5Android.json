@@ -1,6 +1,20 @@
 [
   {
     "id": "",
+    "adImp": 11,
+    "title": "Hidden around the World",
+    "image": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-62bt4.png?resize=1&w=480&h=270&quality=medium",
+    "url": "https://store.epicgames.com/p/hidden-around-the-world-android-11f5f3",
+    "price": 3,
+    "store": "Epic Games",
+    "status": 1,
+    "horizontal": "fechasProgramadas",
+    "startDate": "2026-11-19T15:00:00.000Z",
+    "endDate": "2026-11-26T16:00:00.000Z",
+    "date": ""
+  },
+  {
+    "id": "",
     "adImp": 1,
     "title": "RCS - Real Combat Simulator",
     "image": "https://play-lh.googleusercontent.com/2KpHBgFlOckEsebYYc-_HNhMA6Jx-f4e0rizKkKpK5cK0dxf4gaM8S-c8Z44acObCaT0bn_zkp5FmTLqQGbg=s480-rw",
