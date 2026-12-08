@@ -1,6 +1,20 @@
 [
   {
     "adImp": 1,
+    "title": "Zi",
+    "image": "https://cdn1.epicgames.com/spt-assets/46bc436a0a2144edbc86b1c43024eaed/zi-1w1qi.jpg?w=720&quality=high&resize=1",
+    "url": "https://store.epicgames.com/p/next-game-c139be",
+    "price": 10,
+    "store": "Epic Games",
+    "status": 1,
+    "horizontal": "fechasProgramadas",
+    "startDate": "2026-12-07T19:00:00.000Z",
+    "endDate": "2026-12-14T19:00:00.000Z",
+    "date": "",
+    "id": ""
+  },
+  {
+    "adImp": 1,
     "title": "Julai",
     "image": "https://cdn1.epicgames.com/spt-assets/26bfcd380ea544fa85671bc2a8598fbc/julai-1w3s7.jpg?w=720&quality=high&resize=1",
     "url": "https://store.epicgames.com/p/julai-03ca17",
@@ -8,7 +22,7 @@
     "store": "Epic Games",
     "status": 1,
     "horizontal": "fechasProgramadas",
-    "startDate": "2026-12-03T16:00:00.000Z",
+    "startDate": "2026-12-07T19:00:00.000Z",
     "endDate": "2026-12-14T19:00:00.000Z",
     "date": "",
     "id": ""
