@@ -42,20 +42,6 @@
     "id": ""
   },
   {
-    "adImp": 1,
-    "title": "MAFIA HOTEL",
-    "image": "https://cdn1.epicgames.com/spt-assets/f050bad3cfcd406f94bad85c0aa10177/mafia-hotel-1lkct.png?w=720&quality=high&resize=1",
-    "url": "https://store.epicgames.com/p/mafia-hotel-eaea4c",
-    "price": 5,
-    "store": "Epic Games",
-    "status": 1,
-    "horizontal": "fechasProgramadas",
-    "startDate": "2026-12-03T16:00:00.000Z",
-    "endDate": "2026-12-07T16:00:00.000Z",
-    "date": "",
-    "id": ""
-  },
-  {
     "adImp": 2,
     "title": "Die Young",
     "image": "https://www.indiegalacdn.com/imgs/devs/freebies/products/4e318d89-4845-41bb-9481-8a81f062ad0a/prodmain/1638544486.png",
@@ -628,6 +614,20 @@
     "status": 4,
     "startDate": "",
     "endDate": "2050-01-01T15:00:00.000Z"
+  },
+  {
+    "adImp": 1,
+    "title": "MAFIA HOTEL",
+    "image": "https://cdn1.epicgames.com/spt-assets/f050bad3cfcd406f94bad85c0aa10177/mafia-hotel-1lkct.png?w=720&quality=high&resize=1",
+    "url": "https://store.epicgames.com/p/mafia-hotel-eaea4c",
+    "price": 5,
+    "store": "Epic Games",
+    "status": 2,
+    "horizontal": true,
+    "startDate": "2026-12-03T16:00:00.000Z",
+    "endDate": "2026-12-07T16:00:00.000Z",
+    "date": "",
+    "id": ""
   },
   {
     "adImp": 11,
