@@ -1,6 +1,20 @@
 [
   {
     "adImp": 1,
+    "title": "Will Glow the Wisp",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/640890/header.jpg?t=1759283772",
+    "url": "https://parttimeindie.itch.io/will-glow-the-wisp",
+    "store": "itch.io",
+    "price": 3,
+    "status": 1,
+    "horizontal": "fechasProgramadas",
+    "startDate": "2026-12-11T07:00:00.000Z",
+    "endDate": "2027-01-05T18:00:00.000Z",
+    "date": "",
+    "id": ""
+  },
+  {
+    "adImp": 1,
     "title": "Dying Light - Hellraid",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300710/header.jpg?t=1795568851",
     "url": "https://store.steampowered.com/app/1300710/Dying_Light__Hellraid/",
