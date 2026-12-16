@@ -1,6 +1,20 @@
 [
   {
     "adImp": 1,
+    "title": "Courier of the Dead",
+    "image": "https://cdn1.epicgames.com/spt-assets/d7fd6e5b2a3d47afb250e5ae7028105e/courier-of-the-dead-tjg6d.png?w=1440&quality=high&resize=1",
+    "url": "https://store.epicgames.com/p/courier-of-the-dead-a4dcd9",
+    "store": "Epic Games",
+    "price": 7,
+    "status": 1,
+    "horizontal": "fechasProgramadas",
+    "startDate": "2026-12-11T11:00:00.000Z",
+    "endDate": "2027-01-03T23:00:00.000Z",
+    "date": "",
+    "id": ""
+  },
+  {
+    "adImp": 1,
     "title": "Bunnyhop",
     "image": "https://cdn1.epicgames.com/spt-assets/e28462dbf32e4750b6e0682e49435c2c/bunnyhop-1gna7.jpg?w=1440&quality=high&resize=1",
     "url": "https://store.epicgames.com/p/bunnyhop-a179fb",
