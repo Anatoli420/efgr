@@ -57,20 +57,6 @@
   },
   {
     "adImp": 1,
-    "title": "HITMAN WOA - The Undying Pack",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/77b50322bfc89aa830e2088da3b2e19862b21aa5/header.jpg?t=1796407626",
-    "url": "https://store.steampowered.com/app/2828470/HITMAN_WOA_The_Undying_Pack/",
-    "price": 5,
-    "store": "Steam",
-    "status": 1,
-    "horizontal": "fechasProgramadas",
-    "startDate": "2026-12-18T18:00:00.000Z",
-    "endDate": "2026-12-19T18:00:00.000Z",
-    "date": "",
-    "id": ""
-  },
-  {
-    "adImp": 1,
     "title": "Vampire Party",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797617979",
     "url": "https://store.steampowered.com/app/5711280/Vampire_Party/",
@@ -978,6 +964,20 @@
     "status": 4,
     "startDate": "",
     "endDate": "2050-01-01T15:00:00.000Z"
+  },
+  {
+    "adImp": 1,
+    "title": "HITMAN WOA - The Undying Pack",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/77b50322bfc89aa830e2088da3b2e19862b21aa5/header.jpg?t=1796407626",
+    "url": "https://store.steampowered.com/app/2828470/HITMAN_WOA_The_Undying_Pack/",
+    "price": 5,
+    "store": "Steam",
+    "status": 2,
+    "horizontal": true,
+    "startDate": "2026-12-18T18:00:00.000Z",
+    "endDate": "2026-12-19T18:00:00.000Z",
+    "date": "",
+    "id": ""
   },
   {
     "adImp": 11,
