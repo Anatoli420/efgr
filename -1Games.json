@@ -1,6 +1,20 @@
 [
   {
     "adImp": 11,
+    "title": "Fortune Seller",
+    "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg?resize=1&w=854&h=480&quality=medium",
+    "url": "https://store.epicgames.com/p/fortune-seller-218103",
+    "price": 7,
+    "store": "Epic Games",
+    "status": 1,
+    "horizontal": "fechasProgramadas",
+    "startDate": "2026-12-23T16:00:00.000Z",
+    "endDate": "2026-12-24T16:00:00.000Z",
+    "date": "",
+    "id": ""
+  },
+  {
+    "adImp": 11,
     "title": "Dungeon Clawler",
     "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png?resize=1&w=854&h=480&quality=medium",
     "url": "https://store.epicgames.com/p/dungeon-clawler-e9f16f",
