@@ -1,6 +1,20 @@
 [
   {
     "id": "",
+    "adImp": 11,
+    "title": "Calico",
+    "image": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-ub8o9.jpg?resize=1&w=480&h=270&quality=medium",
+    "url": "https://store.epicgames.com/p/calico-android-83faf9",
+    "price": 10,
+    "store": "Epic Games",
+    "status": 1,
+    "horizontal": "fechasProgramadas",
+    "startDate": "2026-12-24T16:00:00.000Z",
+    "endDate": "2026-12-31T16:00:00.000Z",
+    "date": ""
+  },
+  {
+    "id": "",
     "title": "Over The Bridge PRO",
     "image": "https://play-lh.googleusercontent.com/hkVlCQqvR-7XlxuOtlXo6hvV597fHxWoiegYAb3xia2vimK9zGyRm2Twx16WlLCtafLtudMEDXnqy8DjG0h5=w480-h960-rw",
     "url": "https://play.google.com/store/apps/details?id=air.com.littlebigplay.games.premium.overthebridge",
