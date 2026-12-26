@@ -1,5 +1,33 @@
 [
   {
+    "adImp": 1,
+    "title": "Memoria",
+    "image": "https://images.gog-statics.com/8cd8ee0340dc6ef06126ad97dadeb91206fde33fadc1371f26fe917c1e76d3e3_giveaway_465w.webp",
+    "url": "https://www.gog.com/game/memoria",
+    "price": 20,
+    "store": "GoG",
+    "status": 1,
+    "horizontal": "fechasProgramadas",
+    "startDate": "2026-12-25T14:00:00.000Z",
+    "endDate": "2026-12-28T14:00:00.000Z",
+    "date": "",
+    "id": ""
+  },
+  {
+    "adImp": 1,
+    "title": "Path of Exile 2: Conquerors of Wraeclast Mystery Box",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797031047",
+    "url": "https://pathofexile2.com/community/post/23006",
+    "price": 0,
+    "store": "Path of Exile",
+    "status": 1,
+    "horizontal": "fechasProgramadas",
+    "startDate": "2026-12-26T06:00:00.000Z",
+    "endDate": "2027-01-08T10:59:00.000Z",
+    "date": "",
+    "id": ""
+  },
+  {
     "adImp": 11,
     "title": "UNBEATABLE",
     "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg?resize=1&w=854&h=480&quality=medium",
