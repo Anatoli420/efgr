@@ -1,5 +1,19 @@
 [
   {
+    "adImp": 1,
+    "title": "The Seven Enchantments",
+    "image": "https://cdn1.epicgames.com/spt-assets/c23df622f73f46e1bbb20bd5e9bfe734/the-seven-enchantments-ga3io.png?w=720&quality=high&resize=1",
+    "url": "https://store.epicgames.com/p/the-seven-enchantments-374db8",
+    "price": 10,
+    "store": "Epic Games",
+    "status": 1,
+    "horizontal": "fechasProgramadas",
+    "startDate": "2026-12-25T06:00:00.000Z",
+    "endDate": "2026-12-29T20:02:00.000Z",
+    "date": "",
+    "id": ""
+  },
+  {
     "adImp": 11,
     "title": "DEATHLOOP",
     "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93?resize=1&w=854&h=480&quality=medium",
