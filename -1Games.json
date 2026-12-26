@@ -1,6 +1,20 @@
 [
   {
     "adImp": 1,
+    "title": "Together After Dark",
+    "image": "https://cdn1.epicgames.com/spt-assets/42a9aa9f7d7f40d1a0c1aa5c69565757/together-after-dark-p3ld5.png?w=600&quality=high&resize=1",
+    "url": "https://store.epicgames.com/p/together-after-dark-fa0ce0",
+    "price": 3,
+    "store": "Epic Games",
+    "status": 1,
+    "horizontal": "fechasProgramadas",
+    "startDate": "2026-12-26T06:00:00.000Z",
+    "endDate": "2027-01-02T03:03:00.000Z",
+    "date": "",
+    "id": ""
+  },
+  {
+    "adImp": 1,
     "title": "Memoria",
     "image": "https://images.gog-statics.com/8cd8ee0340dc6ef06126ad97dadeb91206fde33fadc1371f26fe917c1e76d3e3_giveaway_465w.webp",
     "url": "https://www.gog.com/game/memoria",
