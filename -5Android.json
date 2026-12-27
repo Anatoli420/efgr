@@ -2,6 +2,20 @@
   {
     "id": "",
     "adImp": 1,
+    "title": "[VIP] Black Shadow : Idle RPG",
+    "image": "https://play-lh.googleusercontent.com/yMfjZ4-jLV7pvORVESmVhkUPCWRbw9OtriHZUXImww6WjPsOmpjRMrpMpnzBUs2T95UYeZQz_ETBOgCsePKFFZA=s480-rw",
+    "url": "https://play.google.com/store/apps/details?id=com.superclay.superknightvip",
+    "store": "Google Play",
+    "price": 10,
+    "date": "",
+    "horizontal": "fechasProgramadas",
+    "status": 1,
+    "startDate": "2024-01-01T06:00:00.001Z",
+    "endDate": "2027-01-04T23:59:59.000Z"
+  },
+  {
+    "id": "",
+    "adImp": 1,
     "title": "Truth Or Dare Pro",
     "image": "https://play-lh.googleusercontent.com/p6OM4ofN001uEEs9RALiywZ1EmMSqfem8_NnvuUllE2Ky9MtI562MYrqhsponJJ7tLBEcsN-bM18J25aubpr=s480-rw",
     "url": "https://play.google.com/store/apps/details?id=com.tryoniarts.truthordare.noads",
@@ -208,20 +222,6 @@
     "status": 1,
     "startDate": "2024-01-01T06:00:00.001Z",
     "endDate": "2026-12-28T23:59:59.000Z"
-  },
-  {
-    "id": "",
-    "adImp": 4,
-    "title": "Shadow Hunter: Offline Premium",
-    "image": "https://play-lh.googleusercontent.com/0s2XJkThZccJhXTR9ptbVpPY_TYpfegqZUwSJDayIi9byabZCElJcT7p1-wVCE_bjVk=s480-rw",
-    "url": "https://play.google.com/store/apps/details?id=com.eapublishing.dhsw.paid",
-    "store": "Google Play",
-    "price": 1,
-    "date": "",
-    "horizontal": "fechasProgramadas",
-    "status": 1,
-    "startDate": "2024-01-01T06:00:00.001Z",
-    "endDate": "2026-12-26T23:59:59.000Z"
   },
   {
     "id": "",
@@ -738,6 +738,20 @@
     "status": 4,
     "startDate": "",
     "endDate": "2024-01-01T06:00:00.001Z"
+  },
+  {
+    "id": "",
+    "adImp": 4,
+    "title": "Shadow Hunter: Offline Premium",
+    "image": "https://play-lh.googleusercontent.com/0s2XJkThZccJhXTR9ptbVpPY_TYpfegqZUwSJDayIi9byabZCElJcT7p1-wVCE_bjVk=s480-rw",
+    "url": "https://play.google.com/store/apps/details?id=com.eapublishing.dhsw.paid",
+    "store": "Google Play",
+    "price": 1,
+    "date": "",
+    "horizontal": true,
+    "status": 2,
+    "startDate": "2024-01-01T06:00:00.001Z",
+    "endDate": "2026-12-26T23:59:59.000Z"
   },
   {
     "id": "",
