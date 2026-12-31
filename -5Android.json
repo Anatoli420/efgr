@@ -1,6 +1,20 @@
 [
   {
     "id": "",
+    "adImp": 11,
+    "title": "Mark of the Deep",
+    "image": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1gq0f.jpg?resize=1&w=480&h=270&quality=medium",
+    "url": "https://store.epicgames.com/p/mark-of-the-deep-android-ddf622",
+    "price": 20,
+    "store": "Epic Games",
+    "status": 1,
+    "horizontal": "fechasProgramadas",
+    "startDate": "2026-12-31T16:00:00.000Z",
+    "endDate": "2027-01-07T16:00:00.000Z",
+    "date": ""
+  },
+  {
+    "id": "",
     "adImp": 1,
     "title": "[VIP] Black Shadow : Idle RPG",
     "image": "https://play-lh.googleusercontent.com/yMfjZ4-jLV7pvORVESmVhkUPCWRbw9OtriHZUXImww6WjPsOmpjRMrpMpnzBUs2T95UYeZQz_ETBOgCsePKFFZA=s480-rw",
