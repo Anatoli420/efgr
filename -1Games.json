@@ -1,5 +1,19 @@
 [
   {
+    "adImp": 1,
+    "title": "Anna's Quest",
+    "image": "https://images.gog-statics.com/248fcfe9a1e4070de8ea98353f10330d9e6037fa915c775455ee2e53f276f4b2_giveaway_465w.webp",
+    "url": "https://www.gog.com/game/annas_quest",
+    "price": 20,
+    "store": "GoG",
+    "status": 1,
+    "horizontal": "fechasProgramadas",
+    "startDate": "2026-12-30T14:00:00.000Z",
+    "endDate": "2027-01-02T14:00:00.000Z",
+    "date": "",
+    "id": ""
+  },
+  {
     "adImp": 11,
     "title": "PAYDAY 3",
     "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg?resize=1&w=854&h=480&quality=medium",
